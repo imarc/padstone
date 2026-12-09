@@ -43,7 +43,10 @@ If you use the ops method or import `padstone.sql` manually, the username is *ad
 
 ## Front-End Build
 
-TBD
+Run `npm ci` to install the front-end dependencies. The install initializes
+missing Pronto styles, composables, and directives in `resources/` and the icon sprite in
+`web/`. Existing directories and the sprite are left untouched, so they can be
+customized for the project.
 
 ### Watching/Building assets
 

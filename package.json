@@ -55,6 +55,7 @@
         "vue": "^3.5.45"
     },
     "scripts": {
+        "postinstall": "node scripts/setup-frontend.js",
         "lint": "eslint resources",
         "dev": "vite",
         "preview": "vite preview",

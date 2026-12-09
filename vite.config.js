@@ -1,3 +1,4 @@
+import path from 'node:path'
 import { defineConfig } from 'vite'
 import vue from '@vitejs/plugin-vue'
 import vitrine from '@imarc/vitrine'
@@ -42,6 +43,7 @@ export default defineConfig({
   ],
   resolve: {
     alias: {
+      '@': path.resolve(import.meta.dirname, 'resources/styles'),
       'vue': 'vue/dist/vue.esm-bundler.js'
     }
   },
