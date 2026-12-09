@@ -1,0 +1,27 @@
+scripts/setup-frontend.js
+  s_7ecdb796f4bf60::t_7b1415cc730d69 1-5,7-17
+  s_7ecdb796f4bf60::t_9d9027e6619457 6
+README.md
+  s_7ecdb796f4bf60::t_7b1415cc730d69 46,48-49
+  s_7ecdb796f4bf60::t_9d9027e6619457 47
+package.json
+  s_7ecdb796f4bf60::t_7b1415cc730d69 58
+vite.config.js
+  s_7ecdb796f4bf60::t_fa8893a2b24663 1,46
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "9c51eea8a5dc89e321efbdfc9d83b986f501d650",
+  "prompts": {},
+  "sessions": {
+    "s_7ecdb796f4bf60": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25c88-40a7-7903-b06d-c0692ee4664c",
+        "model": "gpt-6.1-terra"
+      },
+      "human_author": "Kevin Hamer <kevin@imarc.com>"
+    }
+  }
+}
