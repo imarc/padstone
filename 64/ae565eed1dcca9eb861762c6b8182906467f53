@@ -1,0 +1,14 @@
+.gitignore
+  h_fa30cb431001ee 3,7,9-14
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "64ae565eed1dcca9eb861762c6b8182906467f53",
+  "prompts": {},
+  "humans": {
+    "h_fa30cb431001ee": {
+      "author": "Kevin Hamer <kevin@imarc.com>"
+    }
+  }
+}
