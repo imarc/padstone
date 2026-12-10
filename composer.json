@@ -1,4 +1,7 @@
 {
+  "name": "imarc/padstone",
+  "description": "A CraftCMS starter kit.",
+  "license": "proprietary",
   "minimum-stability": "dev",
   "prefer-stable": true,
   "repositories": [
@@ -42,6 +45,7 @@
   "config": {
     "allow-plugins": {
       "craftcms/plugin-installer": true,
+      "php-http/discovery": true,
       "yiisoft/yii2-composer": true
     },
     "sort-packages": true,
