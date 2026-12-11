@@ -36,6 +36,8 @@ settings:
             target: _blank
           label: 'Open in a new tab'
           mode: manual
+    mediaEmbed:
+      previewsInData: true
   purifierConfig: null
   purifyHtml: true
   showUnpermittedFiles: false
@@ -53,6 +55,7 @@ settings:
     - insertImage
     - undo
     - redo
+    - mediaEmbed
     - htmlEmbed
   wordLimit: null
 translationKeyFormat: null
