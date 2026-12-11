@@ -1,0 +1,207 @@
+config/routes.php
+  s_02a088eba8ee2c::t_481bf4a0478944 9
+templates/_blocks/cardSection.twig
+  s_02a088eba8ee2c::t_481bf4a0478944 8,11,44
+templates/_columns/testimonial.twig
+  s_02a088eba8ee2c::t_481bf4a0478944 11
+resources/js/components/Paginator.vue
+  s_02a088eba8ee2c::t_481bf4a0478944 1-113
+config/project/sections/events--6a005e55-a63c-448a-824a-d719b3f55f46.yaml
+  s_02a088eba8ee2c::t_481bf4a0478944 4-5,8,12-14,17
+templates/_pages/default.twig
+  s_02a088eba8ee2c::t_481bf4a0478944 6
+config/project/fields/featuredImage--bd4fb97b-3b89-49bc-9fdb-c20917cb6776.yaml
+  s_02a088eba8ee2c::t_481bf4a0478944 12,25-26,32
+templates/_pages/teamPage.twig
+  s_02a088eba8ee2c::t_481bf4a0478944 6,10
+config/project/fields/ctaCard--5c34e4ac-c379-4915-ae75-4016817fe223.yaml
+  s_02a088eba8ee2c::t_481bf4a0478944 9,16-18
+config/project/fields/topNavEntry--9affc2aa-55c3-4990-97df-9e714b7bf551.yaml
+  s_02a088eba8ee2c::t_481bf4a0478944 48
+.env.example
+  s_02a088eba8ee2c::t_481bf4a0478944 4,25,36-41
+config/project/fields/topNavItems--99552cc7-97e5-47f7-8587-b78478eed6fc.yaml
+  s_02a088eba8ee2c::t_481bf4a0478944 9,16-18
+config/project/sections/notFoundPage--6d180003-5ba0-4422-bebb-53f81069962e.yaml
+  s_02a088eba8ee2c::t_481bf4a0478944 4-5,8,12-14,17
+config/project/sections/sharedBlocks--89839c0a-8c2a-4ef9-900f-709a4c4b77c1.yaml
+  s_02a088eba8ee2c::t_481bf4a0478944 4-5,8,12-14,17
+templates/_columns/video.twig
+  s_02a088eba8ee2c::t_481bf4a0478944 7
+web/.htaccess
+  s_02a088eba8ee2c::t_481bf4a0478944 1-175,178-185,192
+.gitignore
+  s_02a088eba8ee2c::t_481bf4a0478944 8-13
+config/project/fields/cards--bda481fe-9876-436b-80ba-07294176972e.yaml
+  s_02a088eba8ee2c::t_481bf4a0478944 8-9,11-18,26
+config/project/fields/footerNavItems--d26a5c7a-435f-4562-91fe-d168201e7bed.yaml
+  s_02a088eba8ee2c::t_481bf4a0478944 48
+templates/404.twig
+  s_02a088eba8ee2c::t_481bf4a0478944 1-3
+config/project/fields/breadcrumbTitle--89dec5ed-967b-4adc-96f4-990fe7f52da5.yaml
+  s_02a088eba8ee2c::t_481bf4a0478944 3
+templates/_blocks/testimonialSliderSection.twig
+  s_02a088eba8ee2c::t_481bf4a0478944 3-30,32-75
+config/project/fields/quote--c76d791f-6a12-4609-94f8-66f12eb848fd.yaml
+  s_02a088eba8ee2c::t_481bf4a0478944 7,10-12,14-30,36-43
+templates/_pages/blogPage.twig
+  s_02a088eba8ee2c::t_481bf4a0478944 11,36,51-56,60
+config/project/fields/contentDesigner--0587c309-76fe-4928-9be3-cb2980b7908c.yaml
+  s_02a088eba8ee2c::t_481bf4a0478944 16-18,24-26,32-34,40-42,48-50,56-58,64-66,72-74,80-82
+config/project/entryTypes/contentDesignerPage--c59ecd1c-c856-4983-96da-bbbac954eab0.yaml
+  s_02a088eba8ee2c::t_481bf4a0478944 1-178
+templates/_partials/navigation.twig
+  s_02a088eba8ee2c::t_481bf4a0478944 5-6,56,80
+templates/news/_default.twig
+  s_02a088eba8ee2c::t_481bf4a0478944 7
+config/project/sites/default--52ff5c36-e87c-4674-8f10-76565b13abdf.yaml
+  s_02a088eba8ee2c::t_481bf4a0478944 6,8
+config/project/fields/logos--5217297d-5931-41b9-a7a4-a797bb339952.yaml
+  s_02a088eba8ee2c::t_481bf4a0478944 12,25-26,32
+package.json
+  s_02a088eba8ee2c::t_481bf4a0478944 48-49,52,55
+templates/_index.twig
+  s_02a088eba8ee2c::t_481bf4a0478944 6
+templates/_blocks/mediaSection.twig
+  s_02a088eba8ee2c::t_481bf4a0478944 8
+config/project/categoryGroups/resourceTypes--cb8e727f-8cfd-4234-a8aa-3e11420418cb.yaml
+  s_02a088eba8ee2c::t_481bf4a0478944 42
+config/project/sections/pages--2d21b5d6-ed3b-489e-adb0-784f084e0537.yaml
+  s_02a088eba8ee2c::t_481bf4a0478944 4-15,18,22-24,27
+config/project/sections/blogArticle--091ba845-021e-4b45-af8f-923cd0b13154.yaml
+  s_02a088eba8ee2c::t_481bf4a0478944 4-5,8,12-14,17
+config/project/fields/hero--d56b297b-0f38-4dee-abc3-57498c544f41.yaml
+  s_02a088eba8ee2c::t_481bf4a0478944 16-18
+config/project/fields/blockContent--ff11a7ef-4804-4699-9e26-f9d531a7e760.yaml
+  s_02a088eba8ee2c::t_481bf4a0478944 11-12,16,18-38,47-57,59
+  s_02a088eba8ee2c::t_a8caabca4e8fc4 39-40,58
+config/project/fields/card--a4a2b151-58b8-4935-a0ac-f0dc8216e02d.yaml
+  s_02a088eba8ee2c::t_481bf4a0478944 8-9,11-18
+config/app.web.php
+  s_02a088eba8ee2c::t_481bf4a0478944 1-32
+padstone.sql
+  s_02a088eba8ee2c::t_481bf4a0478944 204-205,409-459,773-776,894-930,1314-1329,1783,1800-1801,2804-2810,2867-2873,3190-3206,3495-3525,3684,3767,3780-3805,3899-3902,3955,3960,3964-3965,3967-3968,4016,4018,4020-4021,4026,4052,4075,4137-4138,4140,4142-4143,4167,4172-4201,4205,4207,4215,4254,4259-4298,4570-4579,4597,4633-4696,4745,4778-4780,4795,4797,4799,4827,4907,5012,5020-5022,5041-5051,5059-5083,5088-5090,5193-5194,5336-5344,5408-5428,5435-5440,5444-5450,5549-5555,5563-5605,5625-5632,5638-5640,5642-5644,5646-5688,5709-5711,5725-5730,5734-5742,5746-5758,5800-5911,5928,6009-6033,6048-6055,6065-6178,6428-6448,6464,6615-6728,6734,6737-6739,6741-6756,6762-6767,6772-7060,7086-7206,7223,7225-7233,7241-7258,7294-7302,7362-9081,9084-9113,9192-9193,9210-9212,9218-9280,9283-9310,9315,9367,9415-10288,10316-11082,11084-11110,11213-11452,11482-12086,12188-12205,12290,12293-12294,12301-12305,12307-12337,12352-12364,12366,12390-12391,12400-12404,12601-12641,13023-13047,13051-13060,13063-13073,13081-13088,13110-13123,13147-13160,13168-13188,13219-13228,13251,13269,13278,13443,13481-13485,13531-13537,13556,13563,13570,13594-13600,13640,13661,13675,13689,13710,13717,13724,13752,13985-14000,14105-14112,14185-14192,14702-14708,14737-14743,14849-14855,15045-15051,15213-15226,15465-15471,15486-15492,15680-15687,15768-15775,15784-15791,15920-15927,16040-16047,16168-16173
+  s_02a088eba8ee2c::t_7fe8c6efc6ba64 16174-16175
+config/project/fields/blogAuthors--adcddd0f-78ee-4ed7-bd80-ee4a2ebf8094.yaml
+  s_02a088eba8ee2c::t_481bf4a0478944 9,14-17,19
+config/project/entryTypes/blogAuthor--c42320a8-209b-458c-a104-5cb1015f0efc.yaml
+  s_02a088eba8ee2c::t_481bf4a0478944 1-70
+templates/_blocks/relatedResourcesSection.twig
+  s_02a088eba8ee2c::t_481bf4a0478944 9,20,32,35
+modules/sitemodule/Module.php
+  s_02a088eba8ee2c::t_481bf4a0478944 1-64
+config/project/fields/pressMentionUrl--b017369d-2ebc-4b60-8af4-d1777deb0450.yaml
+  s_02a088eba8ee2c::t_481bf4a0478944 7,9-24
+config/general.php
+  s_02a088eba8ee2c::t_481bf4a0478944 16,23-26
+config/project/sections/alerts--8457c80e-39d8-4db2-8a6e-184dbf407cbe.yaml
+  s_02a088eba8ee2c::t_481bf4a0478944 4-5,8,12-14,17
+templates/503.twig
+  s_02a088eba8ee2c::t_481bf4a0478944 1-3,5-11
+templates/_blocks/calloutSection.twig
+  s_02a088eba8ee2c::t_481bf4a0478944 8,20
+templates/_macros.twig
+  s_02a088eba8ee2c::t_481bf4a0478944 5,8,27,39,41,60,64,72-73,75
+templates/_partials/mobileNavigation.twig
+  s_02a088eba8ee2c::t_481bf4a0478944 8-9
+config/project/fields/image--dd58c3c0-4afc-4b83-a606-73c8bc282d99.yaml
+  s_02a088eba8ee2c::t_481bf4a0478944 26,34
+config/project/sections/homepage--af012389-66c1-47b3-ac35-1880759c37c5.yaml
+  s_02a088eba8ee2c::t_481bf4a0478944 4-5,8,12-14,17
+config/project/fields/utilityNavEntry--4f264f7a-a063-4e9a-824d-4ba8018a6c27.yaml
+  s_02a088eba8ee2c::t_481bf4a0478944 48
+config/project/sections/navigation--0e0a0c15-2d54-4a63-b4ae-29b75916437e.yaml
+  s_02a088eba8ee2c::t_481bf4a0478944 8,12-14,17
+config/project/fields/abstract--1734b2b5-03f5-435f-a92a-5b5e6125f9bc.yaml
+  s_02a088eba8ee2c::t_481bf4a0478944 7,10-12,14-30,36-43
+templates/_columns/image.twig
+  s_02a088eba8ee2c::t_481bf4a0478944 4
+templates/blog/_entry.twig
+  s_02a088eba8ee2c::t_481bf4a0478944 7
+config/project/fields/ctaLinks--0f24b2a8-d45a-4614-b908-6c6ed9230147.yaml
+  s_02a088eba8ee2c::t_481bf4a0478944 16-18
+composer.json
+  s_02a088eba8ee2c::t_481bf4a0478944 15-16,30-31,50
+config/element-api.php
+  s_02a088eba8ee2c::t_481bf4a0478944 50-51,134-136,144,146-147
+templates/_partials/hero.twig
+  s_02a088eba8ee2c::t_481bf4a0478944 5,33-34,49
+config/project/categoryGroups/blogCategories--9c45b436-5b6e-489c-b3cd-4c442876d973.yaml
+  s_02a088eba8ee2c::t_481bf4a0478944 42
+config/project/siteGroups/d6c3cdc6-9af4-4a8e-9008-56fc71426603.yaml
+  s_02a088eba8ee2c::t_481bf4a0478944 1
+templates/_pages/resourcesPage.twig
+  s_02a088eba8ee2c::t_481bf4a0478944 63-69
+config/project/project.yaml
+  s_02a088eba8ee2c::t_481bf4a0478944 1-90,93-97,104,106,111,113,148,210,213,216,218,242,270,300,302
+config/project/fields/alertContent--35753bc4-1fe5-4dab-9b39-969e168d2c68.yaml
+  s_02a088eba8ee2c::t_481bf4a0478944 7,10-12,14-30,36-43
+templates/_blocks/twoColumnSection.twig
+  s_02a088eba8ee2c::t_481bf4a0478944 8
+config/project/fields/resourceTypes--69705774-001e-4d43-b76b-77eef5713301.yaml
+  s_02a088eba8ee2c::t_481bf4a0478944 9,14
+config/project/sections/resources--ab4da4c8-eed9-4c18-9a65-6cad926fcd59.yaml
+  s_02a088eba8ee2c::t_481bf4a0478944 4-7,10,14-16,19
+config/project/fields/blockContentNoMedia--37581c39-ebd0-4472-aa61-c2f51a891535.yaml
+  s_02a088eba8ee2c::t_481bf4a0478944 7,11-12,14-15,17-58,66-76
+config/project/sections/news--f8914d2d-ddd0-4141-ba2d-c28214f54b2a.yaml
+  s_02a088eba8ee2c::t_481bf4a0478944 4-7,10,14-16,19
+config/app.php
+  s_02a088eba8ee2c::t_481bf4a0478944 20,26-50
+templates/resources/_entry.twig
+  s_02a088eba8ee2c::t_481bf4a0478944 15,39
+config/project/fields/bio--0e078940-3caa-4bc2-84d3-c91c225cb26d.yaml
+  s_02a088eba8ee2c::t_481bf4a0478944 7,10-12,14-30,36-43
+config/project/categoryGroups/resourceTopics--de18a008-1675-459b-bc1e-5f684096b0c2.yaml
+  s_02a088eba8ee2c::t_481bf4a0478944 42
+resources/js/index.js
+  s_02a088eba8ee2c::t_481bf4a0478944 22
+config/project/fields/video--56554df0-f81a-4c6a-b023-706d2789eaa9.yaml
+  s_02a088eba8ee2c::t_481bf4a0478944 7,9-24
+templates/_pages/newsPage.twig
+  s_02a088eba8ee2c::t_481bf4a0478944 7,11
+config/project/fields/heroContent--458fef22-7128-4c44-80db-51f83af8dc3e.yaml
+  s_02a088eba8ee2c::t_481bf4a0478944 7,11-12,14-15,17-30,38-40
+vite.config.js
+  s_02a088eba8ee2c::t_481bf4a0478944 6-7,10-11,16,23-25,38,49-55
+config/project/fields/navLink--c0144003-4e0b-4e16-8a3e-85fab98c9798.yaml
+  s_02a088eba8ee2c::t_481bf4a0478944 9,16-18
+config/project/entryTypes/relatedResourcesSection--798877d5-1c6b-43b0-94a9-203780a1b39f.yaml
+  s_02a088eba8ee2c::t_481bf4a0478944 55
+config/project/sections/team--c98b12f3-a5c4-4329-b13c-d59e97981978.yaml
+  s_02a088eba8ee2c::t_481bf4a0478944 4-5,8,12-14,17
+config/project/fields/testimonialSlides--b4fd5d6c-8267-43f3-bfed-8defac06c057.yaml
+  s_02a088eba8ee2c::t_481bf4a0478944 16-18
+config/project/fields/sharedBlocks--3b057048-977f-4c40-ba97-63d84a65f907.yaml
+  s_02a088eba8ee2c::t_481bf4a0478944 9,14,16-17
+templates/_blocks/baseSection.twig
+  s_02a088eba8ee2c::t_481bf4a0478944 5-13,22,25,30-34,54
+config/project/fields/subBlocks--866793e8-8646-486d-95c2-24ad883f46a7.yaml
+  s_02a088eba8ee2c::t_481bf4a0478944 16-18,24-26,32-34,40-42,48-50
+config/project/sections/blogAuthors--d41feaed-9c5d-41dc-9629-8e9af1b89cbf.yaml
+  s_02a088eba8ee2c::t_481bf4a0478944 1-22
+config/project/fields/resourceTopics--4d061e2c-2f20-41b2-9e12-d11cb1fded64.yaml
+  s_02a088eba8ee2c::t_481bf4a0478944 9,14-15
+config/project/fields/mediaSubBlocks--850e8e38-809a-494d-b643-efd7ff7c48e6.yaml
+  s_02a088eba8ee2c::t_481bf4a0478944 16-18,24-26
+composer.lock
+  s_02a088eba8ee2c::t_6e9fab32c0f128 1-12065
+package-lock.json
+  s_02a088eba8ee2c::t_839661cdb9ec6c 12,15,27-28,32-34,41-43,50-52,55,65-67,70-71,85-87,90,92-94,98-100,103-105,107-109,639-641,644-645,647-648,653-655,657,663-665,677,680,684-686,727-730,732,739,741-744,751,753,755-758,765,767,769-772,779,781,783-786,793,795,797-800,807,809,811-814,821,823,825-828,832-834,838,842-845,847-850,855,859-862,866-867,872,876-879,883-885,889,893-896,898-901,906,910-913,915-918,927-930,932-935,944-947,949-952,961-964,966-969,978-981,983-986,995-998,1000-1003,1012-1015,1017-1020,1029-1032,1034-1037,1046-1049,1051,1056,1060-1063,1065,1070,1074-1077,1079,1084,1088-1091,1093,1102-1105,1107,1117-1119,1138-1140,1178-1180,1183-1185,1187,1191-1193,1196-1197,1201-1203,1206-1210,1212-1214,1218-1220,1223-1224,1228-1230,1233,1237-1239,1242-1243,1247-1249,1252-1255,1259-1261,1264-1266,1270-1272,1394-1396,1593,1604-1607,1754,1786-1788,1935-1937,2657-2680,2751-2753,3086-3088,3309,3354,3563-3565,3567-3576,3660-3662,3674-3676,3679,3705-3707,3747-3749,4016-4018,4038-4040,4057,4059,4066-4068,4270-4272,4276,4286-4311,4972-4974,5102-5104,5107-5108,5111-5112,5335-5337,5410-5412,5415-5419
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "025192d88b5a5fa205185efce4bb5d5319b7d9d4",
+  "prompts": {},
+  "sessions": {
+    "s_02a088eba8ee2c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26167-be07-79b1-8257-bf9b15422516",
+        "model": "gpt-6.1-terra"
+      },
+      "human_author": "Kevin Hamer <kevin@imarc.com>"
+    }
+  }
+}
