@@ -12,8 +12,8 @@
   }
   ],
   "require": {
-    "craftcms/ckeditor": "^4.1.0",
-    "craftcms/cms": "^5.0.0",
+    "craftcms/ckeditor": "^5.0.0",
+    "craftcms/cms": "^5.12.0.1",
     "craftcms/contact-form": "^3.1.0",
     "craftcms/contact-form-honeypot": "^2.1.0",
     "craftcms/element-api": "dev-patch-1",
@@ -27,7 +27,8 @@
     "nystudio107/craft-vite": "^5.0.1",
     "verbb/expanded-singles": "^3.0.0",
     "verbb/field-manager": "^4.0.2",
-    "vlucas/phpdotenv": "^5.4.0"
+    "vlucas/phpdotenv": "^5.4.0",
+    "yiisoft/yii2-redis": "^2.0"
   },
   "require-dev": {
     "craftcms/generator": "^2.0.0",
@@ -46,7 +47,7 @@
     "sort-packages": true,
     "optimize-autoloader": true,
     "platform": {
-      "php": "8.2"
+      "php": "8.4"
     }
   },
   "scripts": {

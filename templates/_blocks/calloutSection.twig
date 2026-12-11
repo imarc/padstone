@@ -5,7 +5,7 @@
     {% set background = block.background.value %}
 {% endif %}
 
- <div class="callout container {{ background }}" {{ block.anchor ? 'id="#' ~ block.anchor ~ "'" : ''}}>
+ <div class="callout container {{ background }}" {% if block.anchor|length %} id="{{ block.anchor }}" {% endif %}>
     <div class="grid -columns-12">
         {% if block.eyebrow %}
             <h2 class="h6 accent-primary cell -span-6 -center">{{ block.eyebrow }}</h2>
@@ -17,7 +17,7 @@
             </div>
         {% endif %}
         <div class="callout__actions cell -span-6 -center">
-            {% for ctaLink in block.ctaLinks.all() %}
+            {% for ctaLink in block.ctaLinks.eagerly().all() %}
                 {% set ctaClass = 'button' %}
                 {% if not loop.first %}
                     {% set ctaClass = ctaClass ~ ' -outline' %}
