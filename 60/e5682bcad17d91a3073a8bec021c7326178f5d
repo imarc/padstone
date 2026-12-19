@@ -1,0 +1,20 @@
+config/element-api.php
+  s_6ec37c66fa152c::t_6e1c0f78612c62 6-13
+  s_6ec37c66fa152c::t_3d8719dde0af9d 33,87
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "60e5682bcad17d91a3073a8bec021c7326178f5d",
+  "prompts": {},
+  "sessions": {
+    "s_6ec37c66fa152c": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "4251951a-2140-47b0-9c80-aba9562fb994",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Kevin Hamer <kevin@imarc.com>"
+    }
+  }
+}
