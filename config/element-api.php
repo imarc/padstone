@@ -3,6 +3,14 @@
 use Craft;
 use craft\elements\Entry;
 use craft\elements\Category;
+use craft\helpers\Db;
+
+// Only accept an orderBy query param that can't contain raw SQL; otherwise use the default.
+function safeOrderBy(array $default) {
+    $orderBy = Craft::$app->request->getQueryParam('orderBy');
+
+    return ($orderBy && Db::isSafeOrderBy($orderBy)) ? $orderBy : $default;
+}
 
 return [
     'defaults' => [
@@ -22,7 +30,7 @@ return [
             $criteria  = ['section' => 'blogArticle'];
             $relatedTo = array();
 
-            $criteria['orderBy'] = Craft::$app->request->getQueryParam('orderBy', ['publicDate' => SORT_DESC, 'title' => SORT_ASC]);
+            $criteria['orderBy'] = safeOrderBy(['publicDate' => SORT_DESC, 'title' => SORT_ASC]);
 
             if ($search = Craft::$app->request->getQueryParam('search')) {
                 $criteria['search'] = $search;
@@ -76,7 +84,7 @@ return [
             $criteria  = ['section' => 'resources'];
             $relatedTo = array();
 
-            $criteria['orderBy'] = Craft::$app->request->getQueryParam('orderBy', ['publicDate' => SORT_DESC, 'title' => SORT_ASC]);
+            $criteria['orderBy'] = safeOrderBy(['publicDate' => SORT_DESC, 'title' => SORT_ASC]);
 
             if ($search = Craft::$app->request->getQueryParam('search')) {
                 $criteria['search'] = $search;
